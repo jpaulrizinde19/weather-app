@@ -1,0 +1,89 @@
+.container {
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    padding: 10px;
+}
+.input-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+input[type='text'] {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.3);
+    color: #fff;
+    outline: none;
+    backdrop-filter: blur(8px);
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.3);
+    color: #fff;
+    cursor: pointer;
+}
+button:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+#err-msg {
+    color: red;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+.city-weather {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+    background: rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(3px);
+    color: #fff;
+    border-radius: 1rem;
+}
+#next-days {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 15px;
+}
+.forecast-card {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    border-radius: 12px;
+    padding: 15px;
+    text-align: center;
+    color: #fff;
+}
+.forecast-card img {
+    width: 60px;
+    height: 60px;
+}
+.temp-cont {
+    display: flex;
+}
+.temp-btns {
+    display: flex;
+    flex-direction: column;
+    margin: 5px;
+    gap: 5px;
+}
+.unit-display {
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px);
+    border: none;
+    border-radius: 12px;
+    padding: 25px;
+    font-size: 2rem;
+    cursor: pointer;
+}
+.unit-display:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
