@@ -1,89 +1,126 @@
+body {
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align: center;
+  font-size: clamp(14px, 1.2vw, 18px);
+}
+
 .container {
-    background-repeat: no-repeat;
-    background-size: cover;
-    text-align: center;
-    padding: 10px;
+  padding: 10px;
 }
 .input-container {
-    display: flex;
-    gap: 10px;
-    margin-bottom: 15px;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
 }
-input[type='text'] {
-    flex: 1;
-    padding: 10px;
-    border: none;
-    border-radius: 10px;
-    background: rgba(255, 255, 255, 0.3);
-    color: #fff;
-    outline: none;
-    backdrop-filter: blur(8px);
+
+input[type="text"] {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  color: #fff;
+  outline: none;
+  backdrop-filter: blur(8px);
+  font-size: clamp(14px, 1.2vw, 22px);
 }
+
+input::placeholder {
+  color: white;
+}
+
 button {
-    padding: 10px 20px;
-    border: none;
-    border-radius: 10px;
-    background: rgba(255, 255, 255, 0.3);
-    color: #fff;
-    cursor: pointer;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.8em;
 }
 button:hover {
-    background: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.5);
 }
+
 #err-msg {
-    color: red;
-    margin-bottom: 15px;
-    text-align: center;
-    font-weight: bold;
+  color: red;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: bold;
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition:
+    max-height 0.5s ease,
+    opacity 0.5s ease;
 }
+
+#err-msg.show {
+  max-height: 100px;
+  opacity: 1;
+}
+
 .city-weather {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    gap: 5px;
-    background: rgba(255, 255, 255, 0.3);
-    backdrop-filter: blur(3px);
-    color: #fff;
-    border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(3px);
+  color: #fff;
+  border-radius: 1rem;
+  transition: 0.3s;
 }
 #next-days {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 20px;
-    gap: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 30px 0;
+  justify-content: center;
 }
+
 .forecast-card {
-    flex: 1;
-    background: rgba(255, 255, 255, 0.2);
-    backdrop-filter: blur(8px);
-    border-radius: 12px;
-    padding: 15px;
-    text-align: center;
-    color: #fff;
+  flex: 1;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  color: #fff;
+  max-width: 500px;
 }
 .forecast-card img {
-    width: 60px;
-    height: 60px;
+  width: 60px;
+  height: 60px;
 }
 .temp-cont {
-    display: flex;
+  display: flex;
 }
 .temp-btns {
-    display: flex;
-    flex-direction: column;
-    margin: 5px;
-    gap: 5px;
+  display: flex;
+  flex-direction: column;
+  margin: 5px;
+  gap: 5px;
 }
 .unit-display {
-    background: rgba(255, 255, 255, 0.2);
-    backdrop-filter: blur(8px);
-    border: none;
-    border-radius: 12px;
-    padding: 25px;
-    font-size: 2rem;
-    cursor: pointer;
+  padding: 25px;
+  font-size: 2rem;
+  cursor: pointer;
 }
-.unit-display:hover {
-    background: rgba(255, 255, 255, 0.5);
+
+.next-days img {
+  width: clamp(40px, 6vw, 150px);
+  height: auto;
+}
+
+@media (min-width: 1440px) {
+  body {
+    font-size: 2vw;
+  }
+
+  input::placeholder {
+    font-size: 1.5vw;
+  }
 }

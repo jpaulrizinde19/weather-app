@@ -1,41 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Weather App</title>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="icon" href="data:,">
-</head>
-<body>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
     <div class="container">
-        <div class="input-container">
-            <input type="text" placeholder="Type a city" class="city">
-            <button id="searchCityBtn">Search</button>
+      <div class="input-container">
+        <input type="text" placeholder="Type a city" class="city" />
+        <button id="searchCityBtn">Search</button>
+      </div>
+      <div class="loading-msg"></div>
+      <div id="err-msg"></div>
+      <div class="city-weather">
+        <h1 id="city-name"></h1>
+        <div class="temp-cont">
+          <h1 id="temperature"></h1>
+          <div class="temp-btns">
+            <div class="unit-display">F</div>
+            <button class="degree-btn">C</button>
+          </div>
         </div>
-        <div class="loading-msg"></div>
-        <div id="err-msg"></div>
-        <div class="city-weather">
-            <h3 id="city-name"></h3>
-            <div class="temp-cont">
-                <h1 id="temperature"></h1>
-                <div class="temp-btns">
-                    <div class="unit-display">F</div>
-                    <button class="degree-btn">C</button>
-                </div>
-            </div>
-            <h4 id="condition"></h4>
-            <div class="icon-container"></div>
-            <div>
-                <p id="feels-like"></p>
-                <p id="humidity"></p>
-                <p id="wind"></p>
-                <p id="description"></p>
-            </div>
+        <h4 id="condition"></h4>
+        <div class="icon-container"></div>
+        <div>
+          <p id="feels-like"></p>
+          <p id="humidity"></p>
+          <p id="wind"></p>
+          <p id="description"></p>
         </div>
-        <div id="next-days">
-        </div>
+      </div>
+      <div id="next-days"></div>
     </div>
     <script src="./script.js"></script>
-</body>
+  </body>
 </html>
